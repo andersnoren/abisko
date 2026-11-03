@@ -169,7 +169,7 @@
 							"fontStyle": "normal",
 							"fontWeight": "100 900",
 							"src": [
-								"file:./assets/fonts/PlusJakartaSans-VariableFont_wght.ttf"
+								"file:./assets/fonts/PlusJakartaSans-VariableFont_wght.woff2"
 							]
 						},
 						{
@@ -178,7 +178,7 @@
 							"fontStyle": "italic",
 							"fontWeight": "100 900",
 							"src": [
-								"file:./assets/fonts/PlusJakartaSans-Italic-VariableFont_wght.ttf"
+								"file:./assets/fonts/PlusJakartaSans-Italic-VariableFont_wght.woff2"
 							]
 						}
 					],

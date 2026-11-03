@@ -3,10 +3,17 @@ Contributors: Anlino
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
 Requires at least: 6.3
 Requires PHP: 7.4
-Tested up to: 6.5
+Tested up to: 7.1
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+A stylish blog theme with bold typography and generous amounts of whitespace.
+
+
+== Description ==
+
+Abisko is a stylish blog theme with a heavy emphasis on bold typography and generous amounts of whitespace. It comes with 5 different theme styles to choose from, and over 30 different block patterns that you can use to quickly build unique page layouts. Demo: https://abisko.andersnoren.se
 
 
 == Installation ==
@@ -14,6 +21,21 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 1. Make sure you're running WordPress 6.3 or later.
 2. Upload the theme.
 3. Activate the theme.
+
+
+== Frequently Asked Questions ==
+
+= Where can I get support? =
+Post your question in the Abisko support forum on WordPress.org: https://wordpress.org/support/theme/abisko/
+
+= Where can I request a feature or report a bug? =
+Open an issue in the Abisko GitHub repository: https://github.com/andersnoren/abisko
+
+
+== Copyright ==
+
+Abisko WordPress Theme, Copyright 2023-2026 Anders Norén
+Abisko is distributed under the terms of the GNU GPL.
 
 
 == Licenses ==
@@ -25,13 +47,13 @@ Abisko bundles the following third-party resources:
 
 Plus Jakarta Sans font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://fonts.google.com/specimen/Figtree/
+Source: https://fonts.google.com/specimen/Plus+Jakarta+Sans
 
 Icons in /assets/images/ from Phosphor Icons
 License: MIT, https://opensource.org/license/mit/
 Source: https://phosphoricons.com
 
-=== Images in screenshot.jpg ===
+Images in screenshot.jpg:
 
 Mountain photo in boat
 License: CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/
@@ -68,6 +90,14 @@ Source: https://www.rawpixel.com/image/5925234/photo-image-background-flower-pub
 
 == Changelog ==
 
+Version 1.0.7 (2026-11-03)
+-------------------------
+- Tested with WordPress 7.1.
+- Converted the Plus Jakarta Sans font files from TTF to WOFF2, reducing their size from 353 KB to 125 KB.
+- Updated the demo URL.
+- Added the Requires at least header to style.css.
+- Added Description, FAQ, Copyright and Upgrade Notice sections to the readme, and fixed the source link for Plus Jakarta Sans.
+
 Version 1.0.6 (2024-05-03)
 -------------------------
 - Updated stylesheet enqueue to make sure the parent theme stylesheet is loaded even when a child theme is active.
@@ -100,3 +130,9 @@ Version 1.0.1 (2023-04-04)
 
 Version 1.0 (2023-03-26)
 -------------------------
+
+
+== Upgrade Notice ==
+
+= 1.0.7 =
+Tested with WordPress 7.1. Smaller font files.
